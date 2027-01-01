@@ -1,0 +1,55 @@
+Inspecting FourColorTheorem.finite_graph_of_checks
+Used FourColorStudy.IsPlaneEmbeddable
+Used FourColorStudy.PlaneDrawing
+Used FourColorStudy.colorable_four_iff
+Used FourColorTheorem.finite_graph_of_checks
+Used FourColor.RealPlane.discretize_to_hypermap
+Used FourColorTheorem.reduce_drawing
+Used FourColorTheorem.positive_partition_of_checks
+Used FourColorTheorem.edge_time_of_checks
+Used FourColorTheorem.time_of_coloring
+Used FourColorTheorem.read_edges
+Used FourColorTheorem.edge_time_iff
+Used FourColorTheorem.time_pos_iff_width
+Used FourColorTheorem.edgePole_width
+Used FourColorTheorem.ATG.liftPole_width
+Used FourColorTheorem.ATG.lifts_eq
+Used OAI.NumberTheory.Transcendence.Tensor.Layout.sum_factor
+Used FourColorTheorem.partition_iff
+Used FourColorTheorem.ATG.contract_eq
+Used FourColorTheorem.ATG.kernel_eq
+Used FourColorTheorem.ATG.local_product
+Used OAI.NumberTheory.Transcendence.Tensor.Layout.separate
+Used FourColor.Hypermap.Patch.colorable_patch
+Used FourColorTheorem.ATG.amalgamate
+Used OAI.NumberTheory.Transcendence.Tensor.Layout.glue
+Used FourColorTheorem.no_minimal
+Used FourColorTheorem.impossible_at_twelve
+Used FourColorTheorem.after_exclusions
+Used FourColorTheorem.remaining_faces
+Used FourColorTheorem.capacity_of_width
+Used FourColorTheorem.dominate_profile
+Used FourColorTheorem.sacWidth_cell
+Used FourColorTheorem.sacWidth_mono
+Used FourColorTheorem.sacWidth_strict
+Used OAI.NumberTheory.BirchSwinnertonDyer.BSD.P2.Pole.strictMono_width
+Used FourColorTheorem.TimeBands.ledger_width
+Used FourColor.dscore1_le_five
+Used FourColorTheorem.total_width
+Used FourColorTheorem.balance_eq
+Used FourColorTheorem.TimeBands.hasLevel
+Used OAI.NumberTheory.BirchSwinnertonDyer.BSDSpec.SAC.Cell.pole
+Used OAI.NumberTheory.BirchSwinnertonDyer.BSDSpec.SAC.Cell.mass
+Checked 73425 constants. Axioms: #[propext, Classical.choice, Quot.sound]
+Checked 73535 constants. Axioms: #[propext, Classical.choice, Quot.sound]
+Rechecking the dependency closure in an empty Lean kernel environment.
+Kernel: ATG, checked 6049/73535 declarations (8s)
+Kernel: SAC, checked 64192/73535 declarations (370s)
+Kernel: Edge assignments, checked 64243/73535 declarations (371s)
+Kernel: Plane drawings, checked 66338/73535 declarations (408s)
+Kernel: Induction, checked 73535/73535 declarations (773s)
+Kernel: Remaining declarations, checked 73535/73535 declarations (774s)
+Kernel replay OK: FourColorTheorem.map_of_checks
+Kernel replay OK: FourColorTheorem.compactness_of_drawings
+Kernel replay OK: FourColorTheorem.finite_graph_of_checks
+Audit passed.

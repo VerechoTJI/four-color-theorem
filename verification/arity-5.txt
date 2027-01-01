@@ -1,0 +1,6 @@
+Checked 18757 constants. Axioms: #[propext, Classical.choice, Quot.sound]
+Rechecking the selected proofs in an empty Lean kernel environment.
+Kernel: FourColor.exclude5, checked 18757/18757 declarations (537s)
+Kernel: Remaining declarations, checked 18757/18757 declarations (537s)
+Kernel replay OK: FourColor.exclude5
+Selected proofs passed.

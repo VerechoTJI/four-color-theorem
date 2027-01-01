@@ -1,0 +1,17 @@
+Lean 4.34.1, Mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+vendor/openai-math: 42 Lean sources
+vendor/fourcolor-study/FourColorStudy: 5 Lean sources
+vendor/fourcolor-study/upstream: 803 Lean sources
+Configurations in source: 633
+Ring sizes: 6 -> 1, 7 -> 1, 8 -> 5, 9 -> 8, 10 -> 31, 11 -> 81, 12 -> 175, 13 -> 194, 14 -> 137
+Arity exclusions in source: 5 through 11
+vendor/openai-math: 42 exact copies, 0 local adaptations
+vendor/openai-math: 1 exact copies, 0 local adaptations
+vendor/fourcolor-study: 7 exact copies, 0 local adaptations
+vendor/fourcolor-study/upstream: 801 exact copies, 5 local adaptations
+  FourColor/ChargeBound.lean
+  FourColor/Fast/Hubcap.lean
+  FourColor/Fast/Part.lean
+  FourColor/Fast/RedPart.lean
+  FourColor/Patch.lean
+Source inventory passed. Verify.lean checks the compiled proof dependencies separately.

@@ -1,0 +1,13 @@
+Running lake env lean4export FourColorTheorem.Counts -- Quot Quot.mk Quot.lift Quot.ind propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam FourColorTheorem.Icosahedron.coloring_count
+lake returned 0 after 29.1s
+Theorems: FourColorTheorem.Icosahedron.coloring_count
+Axioms (including requested primitives): Classical.choice, Quot.sound, propext
+Export bytes: 33290743
+Export SHA-256: 5c041b6469acccdf6da77ad66139413f926c7ddec4ada78f955d295d41848b3d
+Running nanoda_bin .lake/crosscheck/counts/nanoda.json
+nanoda_bin returned 0 after 31.7s
+Running con-ron --verified --jobs=1 .lake/crosscheck/counts/export.ndjson
+con-ron returned 0 after 90.5s
+Both external checks passed.
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 7788 declarations (--verified)

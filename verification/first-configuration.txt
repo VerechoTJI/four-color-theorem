@@ -1,0 +1,4 @@
+cf001: coordinates and 21 edges checked, 6 outer and 4 interior vertices.
+732 valid boundaries. Extensions per boundary: 0 for 348, 1 for 192, 2 for 192.
+The alternating boundary has no direct extension. The changed one has exactly one.
+576 colorings, recovered independently from the 24 normalized colorings.
