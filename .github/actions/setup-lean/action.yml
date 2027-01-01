@@ -1,0 +1,20 @@
+name: Prepare Lean
+description: Install the pinned toolchain and fetch only the Mathlib modules used here.
+runs:
+  using: composite
+  steps:
+    - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1.8.0
+      with:
+        auto-config: "false"
+        use-mathlib-cache: "false"
+        use-github-cache: "false"
+    - name: Fetch Mathlib imports
+      shell: bash
+      run: |
+        # The cache tool includes each module's transitive imports. Match CRLF sources too.
+        git grep -hEo '^((private|public|meta) +)*import +Mathlib(\.[A-Za-z0-9_]+)*' -- '*.lean' |
+          awk '{print $NF}' | sort -u > "$RUNNER_TEMP/mathlib-modules"
+        mapfile -t modules < "$RUNNER_TEMP/mathlib-modules"
+        test "${#modules[@]}" -gt 0
+        lake exe cache get "${modules[@]}"
+        git diff --exit-code -- lean-toolchain lake-manifest.json

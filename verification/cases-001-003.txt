@@ -1,0 +1,10 @@
+Checked 12087 constants. Axioms: #[propext, Classical.choice, Quot.sound]
+Rechecking the selected proofs in an empty Lean kernel environment.
+Kernel: FourColor.cf001_reducible, checked 12017/12087 declarations (110s)
+Kernel: FourColor.cf002_reducible, checked 12051/12087 declarations (118s)
+Kernel: FourColor.cf003_reducible, checked 12087/12087 declarations (130s)
+Kernel: Remaining declarations, checked 12087/12087 declarations (130s)
+Kernel replay OK: FourColor.cf001_reducible
+Kernel replay OK: FourColor.cf002_reducible
+Kernel replay OK: FourColor.cf003_reducible
+Selected proofs passed.

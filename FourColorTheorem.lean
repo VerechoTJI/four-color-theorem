@@ -1,0 +1,6 @@
+import FourColorTheorem.Ring
+import FourColorTheorem.Icosahedron
+import FourColorTheorem.Counts
+import FourColorTheorem.Diamond
+import FourColorTheorem.Applications
+import FourColorTheorem.FirstConfiguration

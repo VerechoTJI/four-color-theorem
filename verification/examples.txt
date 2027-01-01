@@ -1,0 +1,5 @@
+Two triangles: drawing checked, 48 colorings and 4 per fixed shared edge.
+K4: drawing checked, 0 three-colorings and 24 four-colorings.
+Six vertices: drawing checked, all four colors blocked at vertex 5, alternative verified.
+Icosahedron: drawing checked, both searches verified, 10 representatives.
+All 240 distinct permutations of representative colorings agree with exhaustive search.

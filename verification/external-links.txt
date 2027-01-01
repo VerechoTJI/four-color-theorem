@@ -1,0 +1,19 @@
+Running lake env lean4export FourColorTheorem.Identities FourColorTheorem.CliqueSum FourColorTheorem.Exclusion FourColorTheorem.Readout -- Quot Quot.mk Quot.lift Quot.ind propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam FourColorTheorem.ATG.amalgamate FourColorTheorem.ATG.boundary_res FourColorTheorem.graph_partition_count FourColorTheorem.Enumeration.succeeds FourColorTheorem.FinitePoints.relations_eq_ker FourColorTheorem.ColorAlgebra.equations_iff FourColorTheorem.ColorAlgebra.dimension_four FourColorTheorem.width_eq_dimension FourColorTheorem.Icosahedron.dimension FourColorTheorem.SplitClique.count FourColorTheorem.Separation.clique_sum FourColorTheorem.Separation.read_width FourColorTheorem.extend_clique FourColorTheorem.triangle_lower_bound FourColorTheorem.read_score FourColorTheorem.four_positive_of_width FourColorTheorem.last_arity FourColorTheorem.impossible_at_twelve
+lake returned 0 after 38.5s
+Theorems: FourColorTheorem.ATG.amalgamate, FourColorTheorem.ATG.boundary_res, FourColorTheorem.ColorAlgebra.dimension_four, FourColorTheorem.ColorAlgebra.equations_iff, FourColorTheorem.Enumeration.succeeds, FourColorTheorem.FinitePoints.relations_eq_ker, FourColorTheorem.Icosahedron.dimension, FourColorTheorem.Separation.clique_sum, FourColorTheorem.Separation.read_width, FourColorTheorem.SplitClique.count, FourColorTheorem.extend_clique, FourColorTheorem.four_positive_of_width, FourColorTheorem.graph_partition_count, FourColorTheorem.impossible_at_twelve, FourColorTheorem.last_arity, FourColorTheorem.read_score, FourColorTheorem.triangle_lower_bound, FourColorTheorem.width_eq_dimension
+Axioms (including requested primitives): Classical.choice, Quot.sound, propext
+Export bytes: 311557982
+Export SHA-256: db4bfd6b37827a20270a4db38bae5473bb4fd96054cd98a4d2810ad86ef0b7e3
+
+The first verification session was interrupted. Resumed with --reuse-export db4bfd6b37827a20270a4db38bae5473bb4fd96054cd98a4d2810ad86ef0b7e3
+Theorems: FourColorTheorem.ATG.amalgamate, FourColorTheorem.ATG.boundary_res, FourColorTheorem.ColorAlgebra.dimension_four, FourColorTheorem.ColorAlgebra.equations_iff, FourColorTheorem.Enumeration.succeeds, FourColorTheorem.FinitePoints.relations_eq_ker, FourColorTheorem.Icosahedron.dimension, FourColorTheorem.Separation.clique_sum, FourColorTheorem.Separation.read_width, FourColorTheorem.SplitClique.count, FourColorTheorem.extend_clique, FourColorTheorem.four_positive_of_width, FourColorTheorem.graph_partition_count, FourColorTheorem.impossible_at_twelve, FourColorTheorem.last_arity, FourColorTheorem.read_score, FourColorTheorem.triangle_lower_bound, FourColorTheorem.width_eq_dimension
+Axioms (including requested primitives): Classical.choice, Quot.sound, propext
+Export bytes: 311557982
+Export SHA-256: db4bfd6b37827a20270a4db38bae5473bb4fd96054cd98a4d2810ad86ef0b7e3
+Running nanoda_bin .lake/crosscheck/links/nanoda.json
+nanoda_bin returned 0 after 587.5s
+Running con-ron --verified --jobs=1 .lake/crosscheck/links/export.ndjson
+con-ron returned 0 after 609.7s
+Both external checks passed.
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 47990 declarations (--verified)

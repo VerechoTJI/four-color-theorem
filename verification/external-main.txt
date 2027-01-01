@@ -1,0 +1,13 @@
+Running lake env lean4export FourColorTheorem.Theorem -- Quot Quot.mk Quot.lift Quot.ind propext Quot.sound Classical.choice Nat.add Nat.sub Nat.mul Nat.pow Nat.gcd Nat.div Nat.mod Nat.beq Nat.ble Nat.land Nat.lor Nat.xor Nat.shiftLeft Nat.shiftRight String.ofList Char.ofNat List eagerReduce Nat String String.mk Char optParam autoParam semiOutParam outParam FourColorTheorem.four_color_theorem FourColorTheorem.four_color_any FourColorTheorem.four_color_map FourColorTheorem.four_color_hypermap FourColorTheorem.positive_partition
+lake returned 0 after 857.7s
+Theorems: FourColorTheorem.four_color_any, FourColorTheorem.four_color_hypermap, FourColorTheorem.four_color_map, FourColorTheorem.four_color_theorem, FourColorTheorem.positive_partition
+Axioms (including requested primitives): Classical.choice, Quot.sound, propext
+Export bytes: 992564992
+Export SHA-256: 2205cd9ef42fd2d11c612b3342716f407745d3b6abce1a99f2a2e0738483e5f8
+Running nanoda_bin .lake/crosscheck/main/nanoda.json
+nanoda_bin returned 0 after 6234.2s
+Running con-ron --verified --jobs=3 .lake/crosscheck/main/export.ndjson
+con-ron returned 0 after 8315.1s
+Both external checks passed.
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 105157 declarations (--verified)

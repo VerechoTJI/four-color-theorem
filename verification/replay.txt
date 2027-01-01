@@ -1,0 +1,129 @@
+Inspecting FourColorTheorem.four_color_theorem
+Used FourColorStudy.IsPlaneEmbeddable
+Used FourColorStudy.PlaneDrawing
+Used FourColorStudy.colorable_four_iff
+Used FourColorTheorem.finite_graph_of_checks
+Used FourColor.RealPlane.discretize_to_hypermap
+Used FourColorTheorem.reduce_drawing
+Used FourColorTheorem.positive_partition_of_checks
+Used FourColorTheorem.edge_time_of_checks
+Used FourColorTheorem.time_of_coloring
+Used FourColorTheorem.read_edges
+Used FourColorTheorem.edge_time_iff
+Used FourColorTheorem.time_pos_iff_width
+Used FourColorTheorem.edgePole_width
+Used FourColorTheorem.ATG.liftPole_width
+Used FourColorTheorem.ATG.lifts_eq
+Used OAI.NumberTheory.Transcendence.Tensor.Layout.sum_factor
+Used FourColorTheorem.partition_iff
+Used FourColorTheorem.ATG.contract_eq
+Used FourColorTheorem.ATG.kernel_eq
+Used FourColorTheorem.ATG.local_product
+Used OAI.NumberTheory.Transcendence.Tensor.Layout.separate
+Used FourColor.Hypermap.Patch.colorable_patch
+Used FourColorTheorem.ATG.amalgamate
+Used OAI.NumberTheory.Transcendence.Tensor.Layout.glue
+Used FourColorTheorem.no_minimal
+Used FourColorTheorem.impossible_at_twelve
+Used FourColorTheorem.after_exclusions
+Used FourColorTheorem.remaining_faces
+Used FourColorTheorem.capacity_of_width
+Used FourColorTheorem.dominate_profile
+Used FourColorTheorem.sacWidth_cell
+Used FourColorTheorem.sacWidth_mono
+Used FourColorTheorem.sacWidth_strict
+Used OAI.NumberTheory.BirchSwinnertonDyer.BSD.P2.Pole.strictMono_width
+Used FourColorTheorem.TimeBands.ledger_width
+Used FourColor.dscore1_le_five
+Used FourColorTheorem.total_width
+Used FourColorTheorem.balance_eq
+Used FourColorTheorem.TimeBands.hasLevel
+Used OAI.NumberTheory.BirchSwinnertonDyer.BSDSpec.SAC.Cell.pole
+Used OAI.NumberTheory.BirchSwinnertonDyer.BSDSpec.SAC.Cell.mass
+Found all 633 reducibility proofs and all 7 arity exclusions.
+Checked 106780 constants. Axioms: #[propext, Classical.choice, Quot.sound]
+Checked 106902 constants. Axioms: #[propext, Classical.choice, Quot.sound]
+Rechecking the dependency closure in an empty Lean kernel environment.
+Kernel: ATG, checked 6049/106902 declarations (4s)
+Kernel: SAC, checked 64192/106902 declarations (222s)
+Kernel: Edge assignments, checked 64243/106902 declarations (223s)
+Kernel: Plane drawings, checked 66338/106902 declarations (241s)
+Kernel: Induction, checked 73535/106902 declarations (415s)
+Kernel: Arity 5, checked 74199/106902 declarations (419s)
+Kernel: Arity 6, checked 74309/106902 declarations (444s)
+Kernel: Arity 7, checked 77875/106902 declarations (1604s)
+Kernel: Arity 8, checked 85673/106902 declarations (3668s)
+Kernel: Arity 9, checked 93883/106902 declarations (5276s)
+Kernel: Arity 10, checked 96119/106902 declarations (5471s)
+Kernel: Arity 11, checked 96535/106902 declarations (5504s)
+Kernel: Configurations 1..10, checked 97850/106902 declarations (5526s)
+Kernel: Configurations 11..20, checked 98014/106902 declarations (5553s)
+Kernel: Configurations 21..30, checked 98152/106902 declarations (5586s)
+Kernel: Configurations 31..40, checked 98252/106902 declarations (5595s)
+Kernel: Configurations 41..50, checked 98352/106902 declarations (5605s)
+Kernel: Configurations 51..60, checked 98452/106902 declarations (5616s)
+Kernel: Configurations 61..70, checked 98552/106902 declarations (5634s)
+Kernel: Configurations 71..80, checked 98652/106902 declarations (5662s)
+Kernel: Configurations 81..90, checked 98758/106902 declarations (5697s)
+Kernel: Configurations 91..100, checked 98864/106902 declarations (5720s)
+Kernel: Configurations 101..110, checked 99025/106902 declarations (5817s)
+Kernel: Configurations 111..120, checked 99125/106902 declarations (5832s)
+Kernel: Configurations 121..130, checked 99225/106902 declarations (5845s)
+Kernel: Configurations 131..140, checked 99327/106902 declarations (5868s)
+Kernel: Configurations 141..150, checked 99431/106902 declarations (5894s)
+Kernel: Configurations 151..160, checked 99535/106902 declarations (5921s)
+Kernel: Configurations 161..170, checked 99657/106902 declarations (5966s)
+Kernel: Configurations 171..180, checked 99767/106902 declarations (5997s)
+Kernel: Configurations 181..190, checked 99889/106902 declarations (6060s)
+Kernel: Configurations 191..200, checked 100013/106902 declarations (6133s)
+Kernel: Configurations 201..210, checked 100167/106902 declarations (6220s)
+Kernel: Configurations 211..220, checked 100361/106902 declarations (6430s)
+Kernel: Configurations 221..230, checked 100611/106902 declarations (6692s)
+Kernel: Configurations 231..240, checked 100815/106902 declarations (6893s)
+Kernel: Configurations 241..250, checked 100921/106902 declarations (6932s)
+Kernel: Configurations 251..260, checked 101049/106902 declarations (6982s)
+Kernel: Configurations 261..270, checked 101189/106902 declarations (7046s)
+Kernel: Configurations 271..280, checked 101347/106902 declarations (7172s)
+Kernel: Configurations 281..290, checked 101621/106902 declarations (7477s)
+Kernel: Configurations 291..300, checked 101879/106902 declarations (7753s)
+Kernel: Configurations 301..310, checked 102113/106902 declarations (7954s)
+Kernel: Configurations 311..320, checked 102315/106902 declarations (8160s)
+Kernel: Configurations 321..330, checked 102455/106902 declarations (8244s)
+Kernel: Configurations 331..340, checked 102555/106902 declarations (8256s)
+Kernel: Configurations 341..350, checked 102655/106902 declarations (8272s)
+Kernel: Configurations 351..360, checked 102755/106902 declarations (8313s)
+Kernel: Configurations 361..370, checked 102855/106902 declarations (8341s)
+Kernel: Configurations 371..380, checked 102969/106902 declarations (8427s)
+Kernel: Configurations 381..390, checked 103073/106902 declarations (8486s)
+Kernel: Configurations 391..400, checked 103235/106902 declarations (8643s)
+Kernel: Configurations 401..410, checked 103343/106902 declarations (8684s)
+Kernel: Configurations 411..420, checked 103445/106902 declarations (8730s)
+Kernel: Configurations 421..430, checked 103545/106902 declarations (8759s)
+Kernel: Configurations 431..440, checked 103657/106902 declarations (8821s)
+Kernel: Configurations 441..450, checked 103779/106902 declarations (8911s)
+Kernel: Configurations 451..460, checked 103901/106902 declarations (9037s)
+Kernel: Configurations 461..470, checked 104025/106902 declarations (9132s)
+Kernel: Configurations 471..480, checked 104149/106902 declarations (9220s)
+Kernel: Configurations 481..490, checked 104333/106902 declarations (9415s)
+Kernel: Configurations 491..500, checked 104563/106902 declarations (9643s)
+Kernel: Configurations 501..510, checked 104801/106902 declarations (10002s)
+Kernel: Configurations 511..520, checked 104973/106902 declarations (10249s)
+Kernel: Configurations 521..530, checked 105099/106902 declarations (10332s)
+Kernel: Configurations 531..540, checked 105315/106902 declarations (10560s)
+Kernel: Configurations 541..550, checked 105537/106902 declarations (10778s)
+Kernel: Configurations 551..560, checked 105681/106902 declarations (10888s)
+Kernel: Configurations 561..570, checked 105905/106902 declarations (11086s)
+Kernel: Configurations 571..580, checked 106007/106902 declarations (11118s)
+Kernel: Configurations 581..590, checked 106127/106902 declarations (11187s)
+Kernel: Configurations 591..600, checked 106249/106902 declarations (11297s)
+Kernel: Configurations 601..610, checked 106371/106902 declarations (11366s)
+Kernel: Configurations 611..620, checked 106673/106902 declarations (11769s)
+Kernel: Configurations 621..630, checked 106827/106902 declarations (11879s)
+Kernel: Configurations 631..633, checked 106861/106902 declarations (11893s)
+Kernel: Remaining declarations, checked 106902/106902 declarations (11905s)
+Kernel replay OK: FourColorTheorem.four_color_any
+Kernel replay OK: FourColorTheorem.four_color_map
+Kernel replay OK: FourColorTheorem.four_color_hypermap
+Kernel replay OK: FourColorTheorem.positive_partition
+Kernel replay OK: FourColorTheorem.four_color_theorem
+Audit passed.

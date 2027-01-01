@@ -1,0 +1,4 @@
+# Keep our text files portable and vendored sources byte-for-byte identical.
+* text=auto eol=lf
+vendor/** -text !eol whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.pdf binary !eol
