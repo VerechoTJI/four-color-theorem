@@ -13,11 +13,6 @@ case "$part" in
       printf -v suffix 'Cf%03d' "$i"
       targets+=("FourColor.Reducibility.$suffix")
     done
-    # Transfer the shared ring tables once. In particular, rebuilding Nets14
-    # in the verification job would repeat the slowest prerequisite.
-    if [[ $part == cases-1 ]]; then
-      targets+=(FourColor.Reducibility.Nets{6..14})
-    fi
     ;;
   faces-5-8) targets=(FourColor.Present.P{5..8}.Exclude) ;;
   faces-9-11) targets=(FourColor.Present.P{9..11}.Exclude) ;;
